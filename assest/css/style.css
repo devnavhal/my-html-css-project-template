@@ -1,0 +1,1831 @@
+*
+{
+    margin: 0;
+    padding: 0;
+}
+.navbar-nav .nav-link{
+    font-weight:bold;
+    padding:10px 18px;
+    padding-bottom: 30px;
+}
+.offcanvas{
+    width:280px;
+}
+.col-lg-6.cartex {
+    position: absolute;
+    z-index: 999;
+    top: 0;
+    bottom: 0;
+    margin: auto;
+    display: table;
+    left: 200px;
+   
+}
+
+.caroutext{
+    font-size: 80px;
+    font-weight: bold;
+    color: rgb(252, 251, 251);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    line-height: 1;
+    display: block;
+}
+.cartex p{
+    color: rgb(214, 211, 211);
+    text-align: left;
+    margin-top: 20px;
+    
+}
+.car {
+    position: relative;
+    z-index: 999;
+    height: 700px;
+}
+.btn-box
+{
+    /* background-color: red; */
+    display: flex;
+    gap: 50px;
+}
+.btn1
+{
+    width: 120px;
+    height: 50px;
+    
+}
+.btn2
+{
+    width: 120px;
+    height: 50px;
+    color: blue;
+     
+}
+.btn1:hover
+{
+    background-color: azure;
+    color: blue;
+}
+.btn2:hover
+{
+    background-color: blue;
+    color: azure;
+}
+
+.carousel-inner {
+    height: 100% !important;
+}
+
+.carousel-item {
+    height: 100% !important;
+}
+
+.carousel-item img {
+    .carousel-item img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+}
+
+.col-lg-6.sec-2
+{
+    /* background-color: aqua; */
+   display: flex;
+   align-items: center;
+   justify-content: flex-start;
+   position: relative;
+}
+
+.play-vedio {
+    height: 100px;
+    width: 100px;
+    border-radius: 100px;
+    position: absolute;
+    top: 180px;
+    left: 220px;
+    background-color: blue;
+    cursor: pointer;
+     transition: background-color 0.3s ease;
+}
+.play-vedio-icon
+{
+    height: 31px;
+    width: 31px;
+    border: 2px solid black;
+    border-radius: 31px;
+    margin-left: 34px;
+   margin-top: -15px;
+   background-color: black;
+}
+.play-vedio:hover{
+    background-color:whitesmoke;
+    
+}
+.play-vedio:hover span{
+    color: blue !important;
+}
+
+section.about-wrap {
+    padding: 80px 0;
+   
+}
+.abou{
+    color: blue; 
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+     font-size: 20px;
+}
+.about-text
+{
+    font-size: 50px;  
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    display: block;
+}
+.about-text::after
+{
+    content: "==";
+    display: block;
+    font-size: 20px;
+    color: blue;
+    padding-top: 20px;
+}
+
+.about-listing
+{
+    display: flex;
+    justify-content: space-between;
+    
+}
+.about-list1,
+.about-list2{
+      flex: 1;  
+    
+}   
+.about-list1 span,
+.about-list2 span{
+    display: block;
+    margin-bottom: 15px;
+}
+.run-number
+{
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+}
+.dataCount{
+    font-size: 47px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+}
+.cabcolumn h4{
+    color: grey;
+    font-size: 18px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.services
+{
+    background-color: rgb(246, 244, 244);
+    padding: 70px 0px;
+}
+
+ .card .img-div img
+{
+    width: 100%;
+    /* object-fit: cover; */
+    height: 300px;
+}
+.card-content h3,p{
+     text-align: center;
+     
+}
+.card-content{
+    
+    padding-top: 21px;
+}
+.card{
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+.piggy
+{
+    height: 90px;
+    width: 90px;
+    border-radius: 50px;
+    background-color: aqua;
+    margin: auto;
+    margin-top: -30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.piggy i{
+    font-size: 30px;
+}
+.card-down-text span:hover{
+    color: blue;
+}
+.card-down-text{
+    cursor: pointer;
+}
+.card-down-text span{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: bold;
+}
+.card-down-text{
+    color: grey;
+}
+.team
+{
+  
+    background-image: url("../images/img06.jpg");
+    background-blend-mode: overlay;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: rgba(27, 37, 175, 0.286);
+    margin-top: 3px;
+    padding: 80px 0;
+   
+}
+.content-box
+{
+   background-color: aliceblue; 
+   width: 80%; 
+   margin: auto;
+   margin-top: -30px;
+   position: relative;
+   z-index: 999;
+   padding: 30px;
+   margin-top: -80px;
+}
+.content-box h3,p{
+     text-align: center;
+     
+}
+.card-content-icon
+{
+   
+    display: flex;
+    justify-content: center;
+    justify-content: space-evenly;
+}
+.card-content-icon i{
+     width: 30px;
+    height: 30px;
+   border: 1px solid rgb(236, 230, 230);
+   border-radius: 5px;
+    font-size: 20px;
+    text-align: center;
+    cursor: pointer;
+}
+.card-content-icon i:hover{
+    background-color: blue;
+    color: white;
+}
+.content-box p{
+    color: grey;
+}
+
+
+.logo-slider
+{
+    padding: 40px 0px;
+  
+}
+.mySwiper{
+    width: 90%;
+    margin: auto;
+  }
+
+.swiper-slide{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-left: 70px;
+}
+.swiper-slide img{
+      height: auto !important;
+    width: auto !important;
+    object-fit: contain;
+   
+}
+.testimonials
+{
+    background-color:  rgb(244, 241, 241);
+    padding: 80px 0px;
+}
+.testimonials h2{
+    text-align: center;
+}
+.testimonials h5
+{
+     text-align: center;
+      
+}
+  
+.testi-card-1 {
+    width: 100%;      /* Slide की पूरी width लेगा */
+    height: 100%;
+    background: #fff;
+    border-radius: 10px;
+    padding: 25px;
+    box-shadow: 0 5px 20px rgba(0,0,0,.1);
+    box-sizing: border-box;
+   
+}
+    
+
+
+.testi-card-1-image
+{
+    height: 100px;
+    width: 100px;
+   
+    border-radius: 100px;
+    background-image: url("../images/img10.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin: auto;
+}
+.trstali i{
+    color: blue;
+    font-size: 25px;
+}
+.testi-card-2-image{
+    height: 100px;
+    width: 100px;
+   
+    border-radius: 100px;
+    background-image: url("../images/img11.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin: auto;
+}
+.testi-card-3-image{
+    height: 100px;
+    width: 100px;
+    border-radius: 100px;
+    background-image: url("../images/img12.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin: auto;
+}
+.testimonialSwiper .swiper-slide {
+    padding: 20px !important;
+}
+.Contact-Us h5,h2
+{
+    text-align: center;
+}
+.Contact-Us{
+    background-color: #f6f8fb;
+    padding: 70px 0px;
+}
+
+.form-control{
+  width: 100%;
+  border: 1px solid rgb(255, 249, 249);
+}
+.Contact-form{
+    max-width: 800px;
+    margin: auto;
+}
+ .Contact-Us button.btn.btn-primary.px-3{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    padding: 10px 30px;
+    width: 32vh !important;
+    font-size: 20px;
+}
+.Contact-form button:hover{
+    background-color: whitesmoke;
+    color: blue;
+}
+
+.map{
+    width: 100%;
+    
+}
+.map-section{
+     margin-bottom: -5px;
+}
+.map-down-section
+{
+    padding: 55px 0px;
+    background-color: blue
+}
+.map-down
+{
+    display: flex;
+    justify-content: space-around;
+}
+.map-down button{
+    background-color: black;
+    color: #fff;
+    
+}
+.map-down button:hover{
+    background-color: rgb(63, 62, 62);
+}
+.Contact-addr-phone-email{
+    padding: 70px 0px;
+}
+.Address-icon
+{
+       width: 70px;
+    height: 70px;
+    border: 2px solid rgb(247, 244, 244);
+    border-radius: 80px;
+   
+    display: flex;
+     justify-content: center;
+   
+}
+
+.addr-pho-emai-div
+{
+    display: flex;
+    justify-content: space-evenly;
+    
+}
+.addr-pho-emai-div i{
+    
+    font-size: 35px;
+    color: blue;
+}
+.addr-pho-emai-div-content span{
+     color: grey;
+}
+.addr-pho-emai-div-content{
+    padding: 0px 50px;
+}
+.footer-last-content-2 i{
+     width: 30px;
+    height: 30px;
+   border: 1px solid rgb(236, 230, 230);
+   border-radius: 5px;
+    font-size: 20px;
+    text-align: center;
+    cursor: pointer;
+    margin: 6px;
+}
+.footer-last-content-2 i:hover{
+    background-color: blue;
+    color: white;
+}.footer-last-content{
+    display: flex;
+    justify-content: space-between;
+}
+html {
+    scroll-behavior: smooth;
+}
+  
+/* Mobile responsive */
+
+@media (max-width:767px) {
+    
+    
+    .car {
+    height: 278px !important;
+}
+.addr-pho-emai-div {
+    flex-wrap: wrap;
+}
+.caroutext {
+    
+    font-size: 34px;
+    color: #e5e2e2;
+}
+.main_slider .col-lg-6.cartex {
+    top: -110px !important;
+}
+
+.cartex {
+    left: unset !important;
+}
+.carousel-item img {
+    width: 100%;
+    object-fit: cover;
+    height: 100%;
+}
+section.about-wrap {
+   padding: 10px 0;
+}
+ .play-vedio{
+        width: 90px;
+        height: 90px;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+    }
+
+    .play-vedio-icon{
+        position: absolute;
+        top: 5px;      /* Zarurat ke hisaab se badhao/ghatao */
+        left: 15%;
+        transform: translateX(-50%);
+    }
+
+    .play-vedio-icon i{
+        font-size: 10px;
+        
+    }
+.about-wrap .col-lg-6{
+    margin-top: 30px;
+}
+.about-text{
+    font-size: 30px;
+    padding: 5px;
+    line-height: 40px;
+}
+.about-wrap .col-lg-6 p{
+    
+    margin-bottom: 5px;
+    text-align: left;
+    font-size: 14px;
+    color: grey;
+}
+
+section.header-section {
+    display: none;
+}
+
+.col-lg-6.cartex {
+    top: -50px;
+}
+.about-text::after {
+    content: "==";
+    display: block;
+    font-size: 20px;
+    color: blue;
+    padding: 0;
+}
+.about-listing {
+    display: unset;
+    font-size: 14px;
+    color: grey;
+}
+.about-wrap .container hr {
+    margin-top: 30px !important;
+    color: grey !important;
+    width: 95% !important;
+}
+.services {
+    background-color: rgb(246, 244, 244);
+    padding: 30px 0px;
+    margin-top: 20px;
+}
+
+.card .img-div img {
+    width: 100%;
+    object-fit: cover;
+    height: 300px;
+}
+.services .col-lg-4{
+    margin-top: 15px;
+}
+.card-down-text{
+    margin-top: -12px;
+}
+.team {
+    background-image: url("../images/img06.jpg");
+    background-blend-mode: overlay;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: rgba(27, 37, 175, 0.286);
+    margin-top: 3px;
+    padding: 55px 0;
+}
+.team .col-lg-4{
+     margin-top: 15px;
+}
+.swiper-slide{
+    padding-left: 25px;
+}
+.logo-slider p{
+     
+    
+    color: grey;
+    font-size: 16px;
+    font-family: cursive;
+    margin-top: -30px;  
+    padding-bottom: 0px;
+    margin-top: 16px;
+}
+.logo-slider {
+    padding: 0px 0px;
+}
+.logo-slider .swiper-slide{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100px;
+}
+
+ .logo-slider .swiper-slide img{
+        width: 80%;
+        height: 70px;
+        object-fit: contain;
+    }
+    .testimonials {
+    background-color: rgb(244, 241, 241);
+    padding: 35px 0px;
+}
+.testimonialSwiper{
+        padding:20px 15px;
+    }
+
+    .testi-card-1{
+        padding:20px 15px;
+    }
+
+    .trstali p{
+        font-size:14px;
+        line-height:24px;
+    }
+
+    .trstali strong{
+        font-size:18px;
+    }
+.testimonials .row{
+    
+    padding-top: 1rem!important;
+}
+.Contact-Us {
+    background-color: #f6f8fb;
+    padding: 30px 0px;
+}
+/* .Contact-Us .Contact-form .col-lg-6{
+    margin-bottom: 1rem!important;
+
+} */
+.Contact-Us .row {
+    padding-top: 1rem!important;
+}
+.form-control{
+    margin-top: 12px;
+}
+.col-lg-6.mb-3 {
+    margin-bottom: 2px !important;
+}
+.col-12.mt-4 {
+    margin-top: 0.5rem !important;
+}
+
+.Contact-Us .col-12 button.btn.btn-primary.px-3
+{
+    width: 39vh !important;
+}
+.map-section {
+    margin-bottom: -6px !important;
+}
+  .map iframe{
+        height: 250px;
+    }
+   
+    .map-down-section {
+    padding: 0px 0px;
+    background-color: blue;
+}
+.map-down{
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        gap: 20px;
+        padding: 40px 10px;
+
+    }
+    .map-down-section .col-12 button.btn.btn-primary.px-3{
+        width: 39vh !important;
+    }
+
+    .map-down strong{
+        font-size: 22px !important;
+        line-height: 34px;
+    }
+    .addr-pho-emai-div {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;   /* Har div ke beech same gap */
+    }
+
+    .addr-pho-emai-div-content {
+        width: 100%;
+        max-width: 300px; /* Optional: div ki width */
+        text-align: center;
+    }
+     .Address-icon {
+        display: flex;
+         flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        margin: 0 auto; 
+    }
+    .footer-last-content
+    {
+         display: flex;
+         flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;
+    }
+}
+
+ 
+
+/* tablet responsive */
+
+
+@media (min-width:768px) and (max-width:1023px) {
+     
+ .car {
+    height: 278px !important      ;
+}
+.addr-pho-emai-div {
+    flex-wrap: wrap;
+}
+.caroutext {
+    
+    font-size: 36px;
+    color: #e5e2e2;
+}
+.main_slider .cartex
+{
+    top: -110px !important;
+}
+.cartex {
+    left: unset !important;
+}
+.carousel-item img {
+    width: 100%;
+    object-fit: cover;
+    height: 100%;
+    
+}
+  .sec-2 img{
+    margin: auto;
+}
+section.about-wrap {
+   padding: 10px 0;
+}
+.play-vedio{
+        width: 90px;
+        height: 90px;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+    }
+
+    .play-vedio-icon{
+        position: absolute;
+        top: 5px;      /* Zarurat ke hisaab se badhao/ghatao */
+        left: 15%;
+        transform: translateX(-50%);
+    }
+
+    .play-vedio-icon i{
+        font-size: 10px;
+        
+    }
+
+.about-wrap .col-lg-6{
+    margin-top: 30px;
+}
+.about-text{
+    font-size: 30px;
+    padding: 5px;
+    line-height: 40px;
+}
+.about-wrap .col-lg-6 p{
+    
+    margin-bottom: 5px;
+    text-align: left;
+    font-size: 14px;
+    color: grey;
+}
+
+section.header-section {
+    display: none;
+}
+.card{
+     
+        width: 100%;
+    }
+.card-content p{
+    text-align: center;
+    font-size: 14px;
+}
+.team .team-img-div{
+    margin-top: 20px;
+}
+.col-lg-6.cartex {
+    top: -50px;
+}
+.about-text::after {
+    content: "==";
+    display: block;
+    font-size: 20px;
+    color: blue;
+    padding: 0;
+}
+.about-listing {
+    display: flex;
+    font-size: 14px;
+    color: grey;
+}
+.about-wrap .container hr {
+    margin-top: 30px !important;
+    color: grey !important;
+    width: 95% !important;
+}
+.services {
+    background-color: rgb(246, 244, 244);
+    padding: 30px 0px;
+    margin-top: 20px;
+}
+
+.card .img-div img {
+    width: 100%;
+    object-fit: cover;
+    height: 300px;
+}
+.services .col-lg-4{
+    margin-top: 15px;
+}
+.card-down-text{
+    margin-top: -12px;
+}
+.team {
+    background-image: url("../images/img06.jpg");
+    background-blend-mode: overlay;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: rgba(27, 37, 175, 0.286);
+    margin-top: 3px;
+    padding: 55px 0;
+}
+.team .col-lg-4{
+     margin-top: 15px;
+}
+.swiper-slide{
+    padding-left: 25px;
+}
+.logo-slider p{
+     
+    
+    color: grey;
+    font-size: 16px;
+    font-family: cursive;
+    margin-top: -30px;  
+    padding-bottom: 0px;
+    margin-top: 16px;
+}
+.logo-slider {
+    padding: 0px 0px;
+}
+.logo-slider .swiper-slide{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100px;
+}
+
+ .logo-slider .swiper-slide img{
+        width: 80%;
+        height: 70px;
+        object-fit: contain;
+    }
+    .testimonials {
+    background-color: rgb(244, 241, 241);
+    padding: 35px 0px;
+}
+.testimonialSwiper{
+        padding:20px 15px;
+    }
+
+    .testi-card-1{
+        padding:20px 15px;
+    }
+
+    .trstali p{
+        font-size:14px;
+        line-height:24px;
+    }
+
+    .trstali strong{
+        font-size:18px;
+    }
+.testimonials .row{
+    
+    padding-top: 1rem!important;
+}
+.Contact-Us {
+    background-color: #f6f8fb;
+    padding: 30px 0px;
+}
+/* .Contact-Us .Contact-form .col-lg-6{
+    margin-bottom: 1rem!important;
+
+} */
+.Contact-Us .row {
+    padding-top: 1rem!important;
+}
+.form-control{
+    margin-top: 12px;
+}
+.col-lg-6.mb-3 {
+    margin-bottom: 2px !important;
+}
+.col-12.mt-4 {
+    margin-top: 0.5rem !important;
+}
+
+.Contact-Us .col-12 button.btn.btn-primary.px-3
+{
+    width: 39vh !important;
+}
+.map-section {
+    margin-bottom: -6px !important;
+}
+  .map iframe{
+        height: 250px;
+    }
+   
+    .map-down-section {
+    padding: 0px 0px;
+    background-color: blue;
+}
+.map-down{
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        gap: 20px;
+        padding: 40px 10px;
+        }
+    .map-down-section .col-12 button.btn.btn-primary.px-3{
+        width: 39vh !important;
+    }
+
+    .map-down strong{
+        font-size: 22px !important;
+        line-height: 34px;
+    }
+    .addr-pho-emai-div {
+       display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;   /* Har div ke beech same gap */
+    }
+
+    .addr-pho-emai-div-content {
+        width: 100%;
+        max-width: 200px; /* Optional: div ki width */
+        text-align: center;
+    }
+     .Address-icon {
+        display: flex;
+         flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        margin: 0 auto; 
+    }
+   
+    
+}
+ 
+
+
+
+@media(min-width: 1023px) and (max-width:1200px){
+ 
+    .car {
+    height: 278px !important      ;
+}
+.addr-pho-emai-div {
+    flex-wrap: wrap;
+}
+
+    .caroutext {
+    font-size: 36px;
+    color: #e5e2e2;
+}
+
+.cartex {
+    left: unset !important;
+}
+.carousel-item img {
+    width: 100%;
+    object-fit: cover;
+    height: 100%;
+    
+}
+  .sec-2 img{
+    margin: auto;
+}
+section.about-wrap {
+   padding: 10px 0;
+}
+.play-vedio{
+        width: 90px;
+        height: 90px;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+    }
+
+    .play-vedio-icon{
+        position: absolute;
+        top: 5px;      /* Zarurat ke hisaab se badhao/ghatao */
+        left: 15%;
+        transform: translateX(-50%);
+    }
+
+    .play-vedio-icon i{
+        font-size: 10px;
+        
+    }
+
+.about-wrap .col-lg-6{
+    margin-top: 30px;
+}
+.about-text{
+    font-size: 30px;
+    padding: 5px;
+    line-height: 40px;
+}
+.about-wrap .col-lg-6 p{
+    
+    margin-bottom: 5px;
+    text-align: left;
+    font-size: 14px;
+    color: grey;
+}
+
+section.header-section {
+    display: none;
+}
+.card{
+     
+        width: 100%;
+    }
+.card-content p{
+    text-align: center;
+    font-size: 14px;
+}
+.team .team-img-div{
+    margin-top: 20px;
+}
+.col-lg-6.cartex {
+    top: -50px;
+}
+.about-text::after {
+    content: "==";
+    display: block;
+    font-size: 20px;
+    color: blue;
+    padding: 0;
+}
+.about-listing {
+    display: flex;
+    font-size: 14px;
+    color: grey;
+}
+.about-wrap .container hr {
+    margin-top: 30px !important;
+    color: grey !important;
+    width: 95% !important;
+}
+.services {
+    background-color: rgb(246, 244, 244);
+    padding: 30px 0px;
+    margin-top: 20px;
+}
+
+.card .img-div img {
+    width: 100%;
+    object-fit: cover;
+    height: 300px;
+}
+.services .col-lg-4{
+    margin-top: 15px;
+}
+.card-down-text{
+    margin-top: -12px;
+}
+.team {
+    background-image: url("../images/img06.jpg");
+    background-blend-mode: overlay;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: rgba(27, 37, 175, 0.286);
+    margin-top: 3px;
+    padding: 55px 0;
+}
+.team .col-lg-4{
+     margin-top: 15px;
+}
+.swiper-slide{
+    padding-left: 25px;
+}
+.logo-slider p{
+     
+    
+    color: grey;
+    font-size: 16px;
+    font-family: cursive;
+    margin-top: -30px;  
+    padding-bottom: 0px;
+    margin-top: 16px;
+}
+.logo-slider {
+    padding: 0px 0px;
+}
+.logo-slider .swiper-slide{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100px;
+}
+
+ .logo-slider .swiper-slide img{
+        width: 80%;
+        height: 70px;
+        object-fit: contain;
+    }
+    .testimonials {
+    background-color: rgb(244, 241, 241);
+    padding: 35px 0px;
+}
+.testimonialSwiper{
+        padding:20px 15px;
+    }
+
+    .testi-card-1{
+        padding:20px 15px;
+    }
+
+    .trstali p{
+        font-size:14px;
+        line-height:24px;
+    }
+
+    .trstali strong{
+        font-size:18px;
+    }
+.testimonials .row{
+    
+    padding-top: 1rem!important;
+}
+.Contact-Us {
+    background-color: #f6f8fb;
+    padding: 30px 0px;
+}
+/* .Contact-Us .Contact-form .col-lg-6{
+    margin-bottom: 1rem!important;
+
+} */
+.Contact-Us .row {
+    padding-top: 1rem!important;
+}
+.form-control{
+    margin-top: 12px;
+}
+.col-lg-6.mb-3 {
+    margin-bottom: 2px !important;
+}
+.col-12.mt-4 {
+    margin-top: 0.5rem !important;
+}
+
+.Contact-Us .col-12 button.btn.btn-primary.px-3
+{
+    width: 39vh !important;
+}
+.map-section {
+    margin-bottom: -6px !important;
+}
+  .map iframe{
+        height: 250px;
+    }
+   
+    .map-down-section {
+    padding: 0px 0px;
+    background-color: blue;
+}
+.map-down{
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        gap: 20px;
+        padding: 40px 10px;
+        }
+    .map-down-section .col-12 button.btn.btn-primary.px-3{
+        width: 39vh !important;
+    }
+
+    .map-down strong{
+        font-size: 22px !important;
+        line-height: 34px;
+    }
+    .addr-pho-emai-div {
+       display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;   /* Har div ke beech same gap */
+    }
+
+    .addr-pho-emai-div-content {
+        width: 100%;
+        max-width: 200px; /* Optional: div ki width */
+        text-align: center;
+    }
+     .Address-icon {
+        display: flex;
+         flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        margin: 0 auto; 
+    }
+}
+
+@media(min-width: 1201px) and (max-width:1440px)
+{
+ 
+.addr-pho-emai-div {
+    flex-wrap: wrap;
+}
+
+ .car{
+    height: 278px !important;
+}
+
+.main_slider{
+    position: relative;
+}
+
+
+
+.cartex{
+    position: absolute;
+    top: 220px !important;
+    left: 100px !important;
+    transform: translateY(-50%);
+    z-index: 999;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+        margin-left: 20px;
+        max-width: 550px;
+    
+
+  
+}
+
+
+.caroutext{
+    font-size: 36px;
+    color: #e5e2e2;
+    
+        font-size: 48px;
+    
+}
+
+.carousel-item img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+  .sec-2 img{
+    margin: auto;
+}
+section.about-wrap {
+   padding: 10px 0;
+}
+.play-vedio{
+        width: 90px;
+        height: 90px;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+    }
+
+    .play-vedio-icon{
+        position: absolute;
+        top: 5px;      /* Zarurat ke hisaab se badhao/ghatao */
+        left: 15%;
+        transform: translateX(-50%);
+    }
+
+    .play-vedio-icon i{
+        font-size: 10px;
+        
+    }
+
+.about-wrap .col-lg-6{
+    margin-top: 30px;
+}
+.about-text{
+    font-size: 30px;
+    padding: 5px;
+    line-height: 40px;
+}
+.about-wrap .col-lg-6 p{
+    
+    margin-bottom: 5px;
+    text-align: left;
+    font-size: 14px;
+    color: grey;
+}
+
+section.header-section {
+    display: none;
+}
+.card{
+     
+        width: 100%;
+    }
+.card-content p{
+    text-align: center;
+    font-size: 14px;
+}
+.team .team-img-div{
+    margin-top: 20px;
+}
+.col-lg-6.cartex {
+    top: -50px;
+}
+.about-text::after {
+    content: "==";
+    display: block;
+    font-size: 20px;
+    color: blue;
+    padding: 0;
+}
+.about-listing {
+    display: flex;
+    font-size: 14px;
+    color: grey;
+}
+.about-wrap .container hr {
+    margin-top: 30px !important;
+    color: grey !important;
+    width: 95% !important;
+}
+.services {
+    background-color: rgb(246, 244, 244);
+    padding: 30px 0px;
+    margin-top: 20px;
+}
+
+.card .img-div img {
+    width: 100%;
+    object-fit: cover;
+    height: 300px;
+}
+.services .col-lg-4{
+    margin-top: 15px;
+}
+.card-down-text{
+    margin-top: -12px;
+}
+.team {
+    background-image: url("../images/img06.jpg");
+    background-blend-mode: overlay;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: rgba(27, 37, 175, 0.286);
+    margin-top: 3px;
+    padding: 55px 0;
+}
+.team .col-lg-4{
+     margin-top: 15px;
+}
+.swiper-slide{
+    padding-left: 25px;
+}
+.logo-slider p{
+     
+    
+    color: grey;
+    font-size: 16px;
+    font-family: cursive;
+    margin-top: -30px;  
+    padding-bottom: 0px;
+    margin-top: 16px;
+}
+.logo-slider {
+    padding: 0px 0px;
+}
+.logo-slider .swiper-slide{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100px;
+}
+
+ .logo-slider .swiper-slide img{
+        width: 80%;
+        height: 70px;
+        object-fit: contain;
+    }
+    .testimonials {
+    background-color: rgb(244, 241, 241);
+    padding: 35px 0px;
+}
+.testimonialSwiper{
+        padding:20px 15px;
+    }
+
+    .testi-card-1{
+        padding:20px 15px;
+    }
+
+    .trstali p{
+        font-size:14px;
+        line-height:24px;
+    }
+
+    .trstali strong{
+        font-size:18px;
+    }
+.testimonials .row{
+    
+    padding-top: 1rem!important;
+}
+.Contact-Us {
+    background-color: #f6f8fb;
+    padding: 30px 0px;
+}
+/* .Contact-Us .Contact-form .col-lg-6{
+    margin-bottom: 1rem!important;
+
+} */
+.Contact-Us .row {
+    padding-top: 1rem!important;
+}
+.form-control{
+    margin-top: 12px;
+}
+.col-lg-6.mb-3 {
+    margin-bottom: 2px !important;
+}
+.col-12.mt-4 {
+    margin-top: 0.5rem !important;
+}
+
+.Contact-Us .col-12 button.btn.btn-primary.px-3
+{
+    width: 39vh !important;
+}
+.map-section {
+    margin-bottom: -6px !important;
+}
+  .map iframe{
+        height: 250px;
+    }
+   
+    .map-down-section {
+    padding: 0px 0px;
+    background-color: blue;
+}
+.map-down{
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        gap: 20px;
+        padding: 40px 10px;
+        }
+    .map-down-section .col-12 button.btn.btn-primary.px-3{
+        width: 39vh !important;
+    }
+
+    .map-down strong{
+        font-size: 22px !important;
+        line-height: 34px;
+    }
+    .addr-pho-emai-div {
+       display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;   /* Har div ke beech same gap */
+    }
+
+    .addr-pho-emai-div-content {
+        width: 100%;
+        max-width: 200px; /* Optional: div ki width */
+        text-align: center;
+    }
+     .Address-icon {
+        display: flex;
+         flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        margin: 0 auto; 
+    }
+}
+@media(min-width: 1440px) and (max-width:1490px){
+.addr-pho-emai-div {
+    flex-wrap: wrap;
+}
+
+ .car{
+    height: 278px !important;
+}
+
+.main_slider{
+    position: relative;
+}
+
+
+
+.cartex{
+    position: absolute;
+    top: 220px !important;
+    left: 100px !important;
+    transform: translateY(-50%);
+    z-index: 999;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+        margin-left: 20px;
+        max-width: 550px;
+    
+
+  
+}
+
+
+.caroutext{
+    font-size: 36px;
+    color: #e5e2e2;
+    
+        font-size: 48px;
+    
+}
+
+.carousel-item img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+  .sec-2 img{
+    margin: auto;
+}
+section.about-wrap {
+   padding: 10px 0;
+}
+.play-vedio{
+        width: 90px;
+        height: 90px;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+    }
+
+    .play-vedio-icon{
+        position: absolute;
+        top: 5px;      /* Zarurat ke hisaab se badhao/ghatao */
+        left: 15%;
+        transform: translateX(-50%);
+    }
+
+    .play-vedio-icon i{
+        font-size: 10px;
+        
+    }
+
+.about-wrap .col-lg-6{
+    margin-top: 30px;
+}
+.about-text{
+    font-size: 30px;
+    padding: 5px;
+    line-height: 40px;
+}
+.about-wrap .col-lg-6 p{
+    
+    margin-bottom: 5px;
+    text-align: left;
+    font-size: 14px;
+    color: grey;
+}
+
+section.header-section {
+    display: none;
+}
+.card{
+     
+        width: 100%;
+    }
+.card-content p{
+    text-align: center;
+    font-size: 14px;
+}
+.team .team-img-div{
+    margin-top: 20px;
+}
+.col-lg-6.cartex {
+    top: -50px;
+}
+.about-text::after {
+    content: "==";
+    display: block;
+    font-size: 20px;
+    color: blue;
+    padding: 0;
+}
+.about-listing {
+    display: flex;
+    font-size: 14px;
+    color: grey;
+}
+.about-wrap .container hr {
+    margin-top: 30px !important;
+    color: grey !important;
+    width: 95% !important;
+}
+.services {
+    background-color: rgb(246, 244, 244);
+    padding: 30px 0px;
+    margin-top: 20px;
+}
+
+.card .img-div img {
+    width: 100%;
+    object-fit: cover;
+    height: 300px;
+}
+.services .col-lg-4{
+    margin-top: 15px;
+}
+.card-down-text{
+    margin-top: -12px;
+}
+.team {
+    background-image: url("../images/img06.jpg");
+    background-blend-mode: overlay;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: rgba(27, 37, 175, 0.286);
+    margin-top: 3px;
+    padding: 55px 0;
+}
+.team .col-lg-4{
+     margin-top: 15px;
+}
+.swiper-slide{
+    padding-left: 25px;
+}
+.logo-slider p{
+     
+    
+    color: grey;
+    font-size: 16px;
+    font-family: cursive;
+    margin-top: -30px;  
+    padding-bottom: 0px;
+    margin-top: 16px;
+}
+.logo-slider {
+    padding: 0px 0px;
+}
+.logo-slider .swiper-slide{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100px;
+}
+
+ .logo-slider .swiper-slide img{
+        width: 80%;
+        height: 70px;
+        object-fit: contain;
+    }
+    .testimonials {
+    background-color: rgb(244, 241, 241);
+    padding: 35px 0px;
+}
+.testimonialSwiper{
+        padding:20px 15px;
+    }
+
+    .testi-card-1{
+        padding:20px 15px;
+    }
+
+    .trstali p{
+        font-size:14px;
+        line-height:24px;
+    }
+
+    .trstali strong{
+        font-size:18px;
+    }
+.testimonials .row{
+    
+    padding-top: 1rem!important;
+}
+.Contact-Us {
+    background-color: #f6f8fb;
+    padding: 30px 0px;
+}
+/* .Contact-Us .Contact-form .col-lg-6{
+    margin-bottom: 1rem!important;
+
+} */
+.Contact-Us .row {
+    padding-top: 1rem!important;
+}
+.form-control{
+    margin-top: 12px;
+}
+.col-lg-6.mb-3 {
+    margin-bottom: 2px !important;
+}
+.col-12.mt-4 {
+    margin-top: 0.5rem !important;
+}
+
+.Contact-Us .col-12 button.btn.btn-primary.px-3
+{
+    width: 39vh !important;
+}
+.map-section {
+    margin-bottom: -6px !important;
+}
+  .map iframe{
+        height: 250px;
+    }
+   
+    .map-down-section {
+    padding: 0px 0px;
+    background-color: blue;
+}
+.map-down{
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        gap: 20px;
+        padding: 40px 10px;
+        }
+    .map-down-section .col-12 button.btn.btn-primary.px-3{
+        width: 39vh !important;
+    }
+
+    .map-down strong{
+        font-size: 22px !important;
+        line-height: 34px;
+    }
+    .addr-pho-emai-div {
+       display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;   /* Har div ke beech same gap */
+    }
+
+    .addr-pho-emai-div-content {
+        width: 100%;
+        max-width: 200px; /* Optional: div ki width */
+        text-align: center;
+    }
+     .Address-icon {
+        display: flex;
+         flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        margin: 0 auto; 
+    }
+}
+
+
+
+
+
